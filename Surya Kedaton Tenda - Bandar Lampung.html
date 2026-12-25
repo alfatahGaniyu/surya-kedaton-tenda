@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surya Kedaton Tenda | Sewa Tenda & Perlengkapan Pesta Bandar Lampung</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        amber: {
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            50: '#FFFBEB',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- ==================== 1. NAVBAR STICKY ==================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo Teks -->
+                <a href="#beranda" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 flex items-center justify-center text-amber-500 shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-tent text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-navy-900 block leading-none">
+                            Surya Kedaton
+                        </span>
+                        <span class="text-xs font-semibold tracking-widest uppercase text-amber-600">
+                            Tenda & Event Equipment
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Menu Navigasi Desktop -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#beranda" class="hover:text-navy-900 transition-colors">Beranda</a>
+                    <a href="#keunggulan" class="hover:text-navy-900 transition-colors">Keunggulan</a>
+                    <a href="#katalog" class="hover:text-navy-900 transition-colors">Katalog</a>
+                    <a href="#paket" class="hover:text-navy-900 transition-colors">Paket Acara</a>
+                    <a href="#kalkulator" class="hover:text-navy-900 transition-colors font-semibold text-amber-600">Kalkulator Sewa</a>
+                    <a href="#galeri" class="hover:text-navy-900 transition-colors">Galeri & Ulasan</a>
+                </nav>
+
+                <!-- Tombol CTA WhatsApp & Hamburger -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/6281272008899?text=Halo%20Surya%20Kedaton%20Tenda,%20saya%20ingin%20konsultasi%20penyewaan%20tenda%20di%20Bandar%20Lampung." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all hover:shadow">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Pesan via WhatsApp</span>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Buka Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#beranda" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Beranda</a>
+            <a href="#keunggulan" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Keunggulan</a>
+            <a href="#katalog" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Katalog Tenda & Alat</a>
+            <a href="#paket" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Paket Acara Populer</a>
+            <a href="#kalkulator" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-semibold text-amber-600 bg-amber-50">Kalkulator Estimasi Sewa</a>
+            <a href="#galeri" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Galeri & Testimoni</a>
+            <div class="pt-3">
+                <a href="https://wa.me/6281272008899?text=Halo%20Surya%20Kedaton%20Tenda,%20saya%20ingin%20bertanya%20mengenai%20sewa%20tenda." 
+                   target="_blank" 
+                   class="w-full flex items-center justify-center gap-2 bg-emerald-600 text-white font-semibold py-3 rounded-xl shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Pesan via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="beranda" class="relative overflow-hidden bg-white pt-10 pb-16 lg:pt-20 lg:pb-24 border-b border-slate-200">
+        <!-- Dekorasi Latar Halus -->
+        <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-96 h-96 bg-navy-900/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Kolom Kiri: Teks & CTA -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-location-dot text-amber-500"></i>
+                        <span>Melayani Seluruh Bandar Lampung & Sekitarnya</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-navy-900 leading-tight">
+                        Wujudkan Momen Spesial Anda dengan <span class="text-amber-600">Tenda Megah</span> & Perlengkapan Terawat
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <strong>Surya Kedaton Tenda</strong> menghadirkan layanan penyewaan tenda dekorasi, tenda roder VIP, kursi futura, panggung, dan tata suara dengan pemasangan rapi, konstruksi kokoh, serta ketepatan waktu yang terjamin.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#katalog" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg shadow-navy-900/20 transition-all hover:-translate-y-0.5">
+                            <span>Lihat Katalog</span>
+                            <i class="fa-solid fa-arrow-right text-sm text-amber-400"></i>
+                        </a>
+                        <a href="#kalkulator" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-navy-900 border border-slate-300 font-semibold px-7 py-3.5 rounded-xl transition-all">
+                            <i class="fa-solid fa-calculator text-amber-600"></i>
+                            <span>Hitung Estimasi Biaya</span>
+                        </a>
+                    </div>
+
+                    <!-- Statistik Singkat -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-100 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-display font-extrabold text-2xl text-navy-900">850+</p>
+                            <p class="text-xs text-slate-500">Acara Sukses</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-2xl text-navy-900">100%</p>
+                            <p class="text-xs text-slate-500">Tepat Waktu H-1</p>
+                        </div>
+                        <div>
+                            <p class="font-display font-extrabold text-2xl text-navy-900">15+ Thn</p>
+                            <p class="text-xs text-slate-500">Pengalaman Lokal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Ilustrasi SVG / Visual Event -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl bg-gradient-to-br from-navy-900 via-navy-800 to-slate-900 p-6 sm:p-8 text-white shadow-2xl border border-slate-700">
+                        <!-- Ilustrasi SVG Tenda Pernikahan Mewah -->
+                        <svg viewBox="0 0 400 280" class="w-full h-auto rounded-xl bg-slate-800/60 p-4 border border-white/10" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Latar Langit & Cahaya Lampu -->
+                            <defs>
+                                <linearGradient id="tentRoof" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#FFFBEB"/>
+                                    <stop offset="100%" stop-color="#FDE68A"/>
+                                </linearGradient>
+                                <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#D97706"/>
+                                    <stop offset="50%" stop-color="#FBBF24"/>
+                                    <stop offset="100%" stop-color="#D97706"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Bintang / Lampu Gantung -->
+                            <circle cx="70" cy="40" r="3" fill="#FBBF24" opacity="0.7"/>
+                            <circle cx="330" cy="35" r="4" fill="#FBBF24" opacity="0.8"/>
+                            <circle cx="200" cy="20" r="3" fill="#FDE68A"/>
+                            
+                            <!-- Atap Tenda Utama -->
+                            <polygon points="200,35 45,115 355,115" fill="url(#tentRoof)"/>
+                            <polygon points="200,35 125,115 275,115" fill="#FEF3C7" opacity="0.8"/>
+                            <!-- Puncak Mahkota Tenda -->
+                            <circle cx="200" cy="32" r="6" fill="#F59E0B"/>
+                            <line x1="200" y1="15" x2="200" y2="32" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+
+                            <!-- Lis Rumbai Emas -->
+                            <path d="M45,115 Q83,132 122,115 Q161,132 200,115 Q239,132 278,115 Q317,132 355,115 L355,126 L45,126 Z" fill="url(#goldAccent)"/>
+
+                            <!-- Tiang Tenda dengan Kain Tirai -->
+                            <rect x="55" y="126" width="12" height="114" fill="#F8FAFC" rx="2"/>
+                            <rect x="145" y="126" width="10" height="114" fill="#E2E8F0" rx="2"/>
+                            <rect x="245" y="126" width="10" height="114" fill="#E2E8F0" rx="2"/>
+                            <rect x="333" y="126" width="12" height="114" fill="#F8FAFC" rx="2"/>
+
+                            <!-- Lampu Chandelier Tengah -->
+                            <line x1="200" y1="126" x2="200" y2="148" stroke="#FBBF24" stroke-width="2"/>
+                            <ellipse cx="200" cy="154" rx="22" ry="7" fill="none" stroke="#FBBF24" stroke-width="2.5"/>
+                            <circle cx="185" cy="154" r="3" fill="#FEF08A"/>
+                            <circle cx="200" cy="156" r="3.5" fill="#FEF08A"/>
+                            <circle cx="215" cy="154" r="3" fill="#FEF08A"/>
+
+                            <!-- Karpet Merah & Panggung -->
+                            <rect x="35" y="240" width="330" height="12" fill="#334155" rx="3"/>
+                            <polygon points="165,240 235,240 255,265 145,265" fill="#DC2626"/>
+                            <line x1="165" y1="240" x2="145" y2="265" stroke="#FBBF24" stroke-width="2"/>
+                            <line x1="235" y1="240" x2="255" y2="265" stroke="#FBBF24" stroke-width="2"/>
+                        </svg>
+
+                        <!-- Badge Info di bawah Ilustrasi -->
+                        <div class="mt-5 flex items-center justify-between gap-4 bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                                    <i class="fa-solid fa-shield-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-white">Gratis Survei Lokasi</p>
+                                    <p class="text-xs text-slate-300">Khusus area Kota Bandar Lampung</p>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold bg-amber-500 text-navy-900 px-3 py-1 rounded-full shrink-0">
+                                Siap H-1
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. KEUNGGULAN KAMI (4 PILAR) ==================== -->
+    <section id="keunggulan" class="py-16 lg:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Mengapa Memilih Kami</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mt-1">
+                    Standar Kualitas Terbaik untuk Kelancaran Acara Anda
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Pilar 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Konstruksi Kokoh & Aman</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Rangka besi galvanis tebal dan sistem penguncian teruji yang tahan terhadap terpaan angin maupun hujan deras.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500 text-navy-900 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Pemasangan Tepat Waktu</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Tim teknis berpengalaman memastikan seluruh tenda dan dekorasi selesai terpasang rapi minimal H-1 sebelum acara dimulai.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Perlengkapan Bersih & Terawat</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Kain plafon tenda, sarung kursi futura, dan taplak meja selalu dicuci bersih dan disetrika sebelum dikirim ke lokasi Anda.
+                    </p>
+                </div>
+
+                <!-- Pilar 4 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500 text-navy-900 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900 mb-2">Harga Transparan</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Rincian biaya jelas sejak awal tanpa biaya tersembunyi. Hitung langsung estimasinya melalui kalkulator interaktif kami.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. KATALOG TENDA & PERLENGKAPAN ==================== -->
+    <section id="katalog" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Katalog Lengkap</span>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mt-1">
+                        Pilihan Tenda & Perlengkapan Pesta
+                    </h2>
+                    <p class="text-sm text-slate-600 mt-2 max-w-xl">
+                        Klik tombol <strong>"Pilih di Kalkulator"</strong> pada item yang Anda butuhkan untuk langsung menghitung estimasi total biaya sewa.
+                    </p>
+                </div>
+
+                <!-- Filter Kategori Interaktif -->
+                <div id="catalog-filters" class="flex flex-wrap gap-2">
+                    <button data-filter="semua" class="filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-navy-900 text-white transition-all">
+                        Semua
+                    </button>
+                    <button data-filter="dekorasi" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Tenda Dekorasi
+                    </button>
+                    <button data-filter="roder" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Tenda Roder/VIP
+                    </button>
+                    <button data-filter="kursi" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Kursi & Meja
+                    </button>
+                    <button data-filter="panggung" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Panggung & Sound
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Item Katalog (Dirender via JavaScript) -->
+            <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Konten diisi otomatis oleh script -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. PAKET ACARA POPULER ==================== -->
+    <section id="paket" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Lebih Hemat & Praktis</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mt-1">
+                    Paket Acara Populer
+                </h2>
+                <p class="text-sm text-slate-600 mt-2">
+                    Paket bundling siap pakai yang paling sering dipesan oleh warga Bandar Lampung untuk berbagai skala acara.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Paket 1: Syukuran Rumah -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">Skala Intim</span>
+                            <i class="fa-solid fa-house-chimney text-slate-400 text-xl"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900">Paket Syukuran Rumah</h3>
+                        <p class="text-xs text-slate-500 mt-1">Cocok untuk pengajian, aqiqah, lamaran, & arisan keluarga.</p>
+                        
+                        <div class="my-6 pb-6 border-b border-slate-100">
+                            <span class="text-xs text-slate-500 block">Mulai dari</span>
+                            <span class="font-display font-extrabold text-3xl text-navy-900">Rp 1.850.000</span>
+                            <span class="text-xs text-slate-500"> / acara</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Tenda Plafon Standar ukuran <strong>4m x 6m (24 m²)</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span><strong>50 Unit</strong> Kursi Plastik + Sarung Kursi Bersih</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span><strong>2 Unit</strong> Meja Prasmanan + Taplak Skirting</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span><strong>1 Unit</strong> Kipas Angin Blower Embun</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Lampu Penerangan Tenda & Pemasangan H-1</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="applyPackageToCalculator('plafon', 6, 4, 50, 1, false, false, 'Paket Syukuran Rumah')" 
+                            class="w-full py-3 px-4 rounded-xl border-2 border-navy-900 text-navy-900 font-bold text-sm hover:bg-navy-900 hover:text-white transition-colors">
+                        Simulasikan Paket Ini
+                    </button>
+                </div>
+
+                <!-- Paket 2: Resepsi Standar (Highlighted) -->
+                <div class="bg-navy-900 text-white rounded-2xl border-2 border-amber-500 p-7 flex flex-col justify-between shadow-xl relative lg:-translate-y-2">
+                    <div class="absolute -top-3.5 right-6 bg-amber-500 text-navy-900 text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
+                        Paling Laris
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-amber-400">Terfavorit</span>
+                            <i class="fa-solid fa-rings-wedding text-amber-400 text-xl"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Paket Resepsi Standar</h3>
+                        <p class="text-xs text-slate-300 mt-1">Ideal untuk resepsi pernikahan di halaman rumah atau jalan kompleks.</p>
+                        
+                        <div class="my-6 pb-6 border-b border-white/10">
+                            <span class="text-xs text-slate-400 block">Mulai dari</span>
+                            <span class="font-display font-extrabold text-3xl text-amber-400">Rp 4.750.000</span>
+                            <span class="text-xs text-slate-400"> / acara</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span>Tenda Dekorasi Serut/Balon ukuran <strong>6m x 12m (72 m²)</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>100 Unit</strong> Kursi Futura + Cover Ketat & Pita</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>1 Set</strong> Panggung Pelaminan (4m x 3m) + Karpet</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>2 Unit</strong> Kipas Angin Blower + 4 Meja Prasmanan</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span>Lampu Chandelier Hias & Karpet Jalan Utama</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="applyPackageToCalculator('dekorasi', 12, 6, 100, 2, true, true, 'Paket Resepsi Standar')" 
+                            class="w-full py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-navy-900 font-extrabold text-sm shadow-lg transition-colors">
+                        Simulasikan Paket Ini
+                    </button>
+                </div>
+
+                <!-- Paket 3: Pernikahan VIP / Roder -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">Eksklusif VIP</span>
+                            <i class="fa-solid fa-crown text-amber-500 text-xl"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-navy-900">Paket Pernikahan VIP</h3>
+                        <p class="text-xs text-slate-500 mt-1">Tenda Roder bentang lebar tanpa tiang tengah untuk acara besar & korporat.</p>
+                        
+                        <div class="my-6 pb-6 border-b border-slate-100">
+                            <span class="text-xs text-slate-500 block">Mulai dari</span>
+                            <span class="font-display font-extrabold text-3xl text-navy-900">Rp 11.500.000</span>
+                            <span class="text-xs text-slate-500"> / acara</span>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-600 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Tenda Roder VIP Dekorasi ukuran <strong>10m x 15m (150 m²)</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span><strong>200 Unit</strong> Kursi Futura VIP + Cover & Pita Emas</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Full Flooring Papan + <strong>Karpet Full Area (150 m²)</strong></span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Panggung Utama (6m x 4m) + <strong>4 Unit</strong> Blower / Misty Fan</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <span>Meja VIP Round Table (4 Set) + Lampu Gantung Kristal</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="applyPackageToCalculator('roder', 15, 10, 200, 4, true, true, 'Paket Pernikahan VIP')" 
+                            class="w-full py-3 px-4 rounded-xl border-2 border-navy-900 text-navy-900 font-bold text-sm hover:bg-navy-900 hover:text-white transition-colors">
+                        Simulasikan Paket Ini
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. KALKULATOR ESTIMASI SEWA INTERAKTIF ==================== -->
+    <section id="kalkulator" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Simulasi Biaya Instan</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mt-1">
+                    Kalkulator Estimasi Sewa Tenda
+                </h2>
+                <p class="text-sm text-slate-600 mt-2">
+                    Sesuaikan ukuran tenda, tambahan perlengkapan, serta jadwal acara Anda untuk mendapatkan rincian harga otomatis.
+                </p>
+            </div>
+
+            <!-- Notifikasi Toast saat item dipilih dari Katalog/Paket -->
+            <div id="calc-notification" class="hidden max-w-4xl mx-auto mb-6 bg-amber-50 border border-amber-300 text-amber-900 px-4 py-3 rounded-xl flex items-center justify-between text-sm shadow-sm">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-circle-info text-amber-600 text-base"></i>
+                    <span id="calc-notification-text">Item berhasil ditambahkan ke kalkulator!</span>
+                </div>
+                <button onclick="document.getElementById('calc-notification').classList.add('hidden')" class="text-amber-700 hover:text-amber-900 font-bold">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Form Input Kalkulator (Kiri) -->
+                <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+                    <!-- 1. Pilihan Jenis Tenda -->
+                    <div>
+                        <label for="calc-tent-type" class="block text-sm font-bold text-navy-900 mb-2">
+                            1. Pilih Jenis Tenda Utama
+                        </label>
+                        <select id="calc-tent-type" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-800 focus:border-navy-900 focus:ring-2 focus:ring-navy-900/20 outline-none">
+                            <option value="plafon" data-price="25000">Tenda Plafon Standar — Rp 25.000 / m²</option>
+                            <option value="dekorasi" data-price="40000" selected>Tenda Dekorasi Serut / Balon — Rp 40.000 / m²</option>
+                            <option value="vip_dekor" data-price="55000">Tenda Dekorasi VIP + Lampu Kristal — Rp 55.000 / m²</option>
+                            <option value="roder" data-price="75000">Tenda Roder Bentang Lebar (Tanpa Tiang Tengah) — Rp 75.000 / m²</option>
+                        </select>
+                    </div>
+
+                    <!-- 2. Input Panjang & Lebar Tenda -->
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="text-sm font-bold text-navy-900">2. Ukuran Area Tenda (Meter)</label>
+                            <span id="calc-area-badge" class="text-xs font-bold bg-navy-900 text-amber-400 px-3 py-1 rounded-full">
+                                Luas: 48 m²
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-length" class="block text-xs text-slate-500 mb-1">Panjang (Meter)</label>
+                                <div class="relative">
+                                    <input type="number" id="calc-length" min="2" max="100" value="8" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 focus:border-navy-900 outline-none">
+                                    <span class="absolute right-3.5 top-2.5 text-xs font-semibold text-slate-400">m</span>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="calc-width" class="block text-xs text-slate-500 mb-1">Lebar (Meter)</label>
+                                <div class="relative">
+                                    <input type="number" id="calc-width" min="2" max="50" value="6" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-navy-900 focus:border-navy-900 outline-none">
+                                    <span class="absolute right-3.5 top-2.5 text-xs font-semibold text-slate-400">m</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Tambahan Perlengkapan -->
+                    <div>
+                        <label class="block text-sm font-bold text-navy-900 mb-3">3. Tambahan Perlengkapan Acara</label>
+                        <div class="space-y-3">
+                            <!-- Kursi Futura -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" id="addon-chair-check" checked class="w-4 h-4 rounded text-navy-900 focus:ring-navy-900">
+                                    <div>
+                                        <span class="text-sm font-semibold text-navy-900 block">Kursi Futura + Cover</span>
+                                        <span class="text-xs text-slate-500">Rp 12.000 / unit</span>
+                                    </div>
+                                </label>
+                                <div class="flex items-center gap-2 self-end sm:self-auto">
+                                    <input type="number" id="addon-chair-qty" min="10" max="1000" step="10" value="60" class="w-20 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-center text-navy-900">
+                                    <span class="text-xs text-slate-500">unit</span>
+                                </div>
+                            </div>
+
+                            <!-- Kipas Blower -->
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3.5 rounded-xl border border-slate-200">
+                                <label class="flex items-center gap-3 cursor-pointer">
+                                    <input type="checkbox" id="addon-blower-check" checked class="w-4 h-4 rounded text-navy-900 focus:ring-navy-900">
+                                    <div>
+                                        <span class="text-sm font-semibold text-navy-900 block">Kipas Angin Blower / Misty Fan</span>
+                                        <span class="text-xs text-slate-500">Rp 350.000 / unit</span>
+                                    </div>
+                                </label>
+                                <div class="flex items-center gap-2 self-end sm:self-auto">
+                                    <input type="number" id="addon-blower-qty" min="1" max="20" value="2" class="w-20 rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-center text-navy-900">
+                                    <span class="text-xs text-slate-500">unit</span>
+                                </div>
+                            </div>
+
+                            <!-- Karpet Full Area -->
+                            <div class="flex items-center justify-between bg-white p-3.5 rounded-xl border border-slate-200">
+                                <label class="flex items-center gap-3 cursor-pointer w-full">
+                                    <input type="checkbox" id="addon-carpet-check" class="w-4 h-4 rounded text-navy-900 focus:ring-navy-900">
+                                    <div class="flex-1 flex flex-col sm:flex-row sm:items-center justify-between">
+                                        <div>
+                                            <span class="text-sm font-semibold text-navy-900 block">Karpet Dasar Mengikuti Luas Tenda</span>
+                                            <span class="text-xs text-slate-500">Rp 10.000 / m² (otomatis sesuai luas tenda)</span>
+                                        </div>
+                                        <span id="addon-carpet-preview" class="text-xs font-semibold text-amber-600 mt-1 sm:mt-0">48 m²</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Panggung Pelaminan / Hiburan -->
+                            <div class="flex items-center justify-between bg-white p-3.5 rounded-xl border border-slate-200">
+                                <label class="flex items-center gap-3 cursor-pointer w-full">
+                                    <input type="checkbox" id="addon-stage-check" class="w-4 h-4 rounded text-navy-900 focus:ring-navy-900">
+                                    <div class="flex-1 flex flex-col sm:flex-row sm:items-center justify-between">
+                                        <div>
+                                            <span class="text-sm font-semibold text-navy-900 block">Set Panggung Pelaminan / Hiburan (4m x 3m)</span>
+                                            <span class="text-xs text-slate-500">Termasuk karpet panggung & tangga akses</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-navy-900 mt-1 sm:mt-0">Rp 750.000</span>
+                                    </div>
+                                </label>
+                            </div>
+
+                            <!-- Sound System Standar -->
+                            <div class="flex items-center justify-between bg-white p-3.5 rounded-xl border border-slate-200">
+                                <label class="flex items-center gap-3 cursor-pointer w-full">
+                                    <input type="checkbox" id="addon-sound-check" class="w-4 h-4 rounded text-navy-900 focus:ring-navy-900">
+                                    <div class="flex-1 flex flex-col sm:flex-row sm:items-center justify-between">
+                                        <div>
+                                            <span class="text-sm font-semibold text-navy-900 block">Paket Sound System Acara (2000 Watt + 2 Mic Wireless)</span>
+                                            <span class="text-xs text-slate-500">Cocok untuk resepsi, MC, & pengajian</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-navy-900 mt-1 sm:mt-0">Rp 1.200.000</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Jadwal & Lokasi Kecamatan di Bandar Lampung -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-slate-200">
+                        <div>
+                            <label for="calc-date" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                4. Tanggal Acara
+                            </label>
+                            <input type="date" id="calc-date" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 focus:border-navy-900 outline-none">
+                        </div>
+                        <div>
+                            <label for="calc-district" class="block text-sm font-bold text-navy-900 mb-1.5">
+                                5. Kecamatan (Bandar Lampung)
+                            </label>
+                            <select id="calc-district" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-800 focus:border-navy-900 outline-none">
+                                <option value="Kedaton">Kedaton (Gratis Ongkir)</option>
+                                <option value="Rajabasa">Rajabasa (Gratis Ongkir)</option>
+                                <option value="Way Halim">Way Halim (Gratis Ongkir)</option>
+                                <option value="Tanjung Karang Pusat">Tanjung Karang Pusat</option>
+                                <option value="Tanjung Karang Timur">Tanjung Karang Timur</option>
+                                <option value="Tanjung Karang Barat">Tanjung Karang Barat</option>
+                                <option value="Sukarame">Sukarame</option>
+                                <option value="Sukabumi">Sukabumi</option>
+                                <option value="Labuhan Ratu">Labuhan Ratu</option>
+                                <option value="Kemiling">Kemiling</option>
+                                <option value="Langkapura">Langkapura</option>
+                                <option value="Teluk Betung Selatan">Teluk Betung Selatan</option>
+                                <option value="Teluk Betung Utara">Teluk Betung Utara</option>
+                                <option value="Teluk Betung Barat">Teluk Betung Barat</option>
+                                <option value="Teluk Betung Timur">Teluk Betung Timur</option>
+                                <option value="Panjang">Panjang</option>
+                                <option value="Bumi Waras">Bumi Waras</option>
+                                <option value="Enggal">Enggal</option>
+                                <option value="Tanjung Senang">Tanjung Senang</option>
+                                <option value="Luar Bandar Lampung (Lampung Selatan/Pesawaran)">Luar Kota (Nataran / Gedong Tataan)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ringkasan Estimasi Biaya (Kanan - Sticky) -->
+                <div class="lg:col-span-5 lg:sticky lg:top-28 bg-navy-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800">
+                    <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                        <h3 class="font-display font-bold text-lg text-white">Ringkasan Estimasi Sewa</h3>
+                        <span class="text-xs font-semibold bg-amber-500/20 text-amber-400 px-2.5 py-1 rounded-lg">
+                            Surya Kedaton
+                        </span>
+                    </div>
+
+                    <!-- Rincian Item Dinamis -->
+                    <div id="summary-breakdown" class="py-5 space-y-3 text-sm border-b border-white/10">
+                        <!-- Diisi otomatis oleh JavaScript -->
+                    </div>
+
+                    <!-- Info Jadwal & Lokasi Terpilih -->
+                    <div class="py-4 space-y-1.5 text-xs text-slate-300 border-b border-white/10">
+                        <div class="flex justify-between">
+                            <span>Tanggal Acara:</span>
+                            <span id="summary-date-display" class="font-semibold text-white">Belum dipilih</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Lokasi Pemasangan:</span>
+                            <span id="summary-district-display" class="font-semibold text-white">Kedaton</span>
+                        </div>
+                    </div>
+
+                    <!-- Total Akhir -->
+                    <div class="py-6">
+                        <div class="flex items-baseline justify-between">
+                            <span class="text-sm text-slate-300">Total Estimasi Biaya</span>
+                            <span id="summary-total" class="font-display font-extrabold text-2xl sm:text-3xl text-amber-400">
+                                Rp 0
+                            </span>
+                        </div>
+                        <p class="text-[11px] text-slate-400 mt-2 leading-relaxed">
+                            *Harga di atas merupakan estimasi awal dan dapat disesuaikan setelah survei kondisi medan/lokasi pemasangan.
+                        </p>
+                    </div>
+
+                    <!-- Tombol Aksi: Pratinjau & Kirim ke WhatsApp -->
+                    <div class="space-y-3">
+                        <button id="btn-preview-wa" type="button" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Kirim Rincian ke WhatsApp</span>
+                        </button>
+                        <button id="btn-reset-calc" type="button" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 font-medium text-xs transition-colors">
+                            Reset Kalkulator
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MODAL PRATINJAU PESAN WHATSAPP ==================== -->
+    <div id="wa-modal" class="hidden fixed inset-0 z-50 bg-navy-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 animate-fade-in">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display font-bold text-base text-navy-900">Pratinjau Pesan Pemesanan</h4>
+                        <p class="text-xs text-slate-500">Admin Surya Kedaton Tenda Bandar Lampung</p>
+                    </div>
+                </div>
+                <button id="close-wa-modal" class="text-slate-400 hover:text-slate-700 p-1.5 rounded-lg">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <div class="my-4">
+                <label class="block text-xs font-semibold text-slate-500 mb-1.5">Teks pesan yang akan dikirim:</label>
+                <textarea id="wa-message-preview" rows="10" readonly class="w-full rounded-xl bg-slate-50 border border-slate-200 p-3.5 text-xs sm:text-sm font-mono text-slate-800 focus:outline-none leading-relaxed"></textarea>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button id="btn-copy-wa" type="button" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold text-sm flex items-center justify-center gap-2">
+                    <i class="fa-regular fa-copy"></i>
+                    <span id="copy-btn-label">Salin Teks</span>
+                </button>
+                <a id="btn-direct-wa" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm flex items-center justify-center gap-2 shadow">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Buka WhatsApp Sekarang</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 7. GALERI PROYEK & TESTIMONI PELANGGAN ==================== -->
+    <section id="galeri" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Bagian Galeri -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Dokumentasi Lapangan</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900 mt-1">
+                    Galeri Pemasangan di Bandar Lampung
+                </h2>
+                <p class="text-sm text-slate-600 mt-2">
+                    Cuplikan hasil pengerjaan tenda dan tata ruang acara oleh tim teknis Surya Kedaton Tenda.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-20">
+                <!-- Galeri 1 -->
+                <div class="group relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-sm">
+                    <img src="https://placehold.co/600x450/0F172A/FBBF24?text=Tenda+Dekorasi+VIP+Kedaton" 
+                         alt="Tenda Dekorasi Pernikahan di Kedaton" 
+                         onerror="this.src='https://placehold.co/600x450/1E293B/FFFFFF?text=Surya+Kedaton+Tenda'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex flex-col justify-end p-4">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Resepsi Pernikahan</span>
+                        <p class="text-sm font-bold text-white">Tenda Dekorasi Serut Emas — Kedaton</p>
+                    </div>
+                </div>
+
+                <!-- Galeri 2 -->
+                <div class="group relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-sm">
+                    <img src="https://placehold.co/600x450/1E293B/F59E0B?text=Tenda+Roder+15x20m+Way+Halim" 
+                         alt="Tenda Roder Acara Instansi di Way Halim" 
+                         onerror="this.src='https://placehold.co/600x450/1E293B/FFFFFF?text=Tenda+Roder+VIP'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex flex-col justify-end p-4">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Gathering Instansi</span>
+                        <p class="text-sm font-bold text-white">Tenda Roder Bentang Lebar — Way Halim</p>
+                    </div>
+                </div>
+
+                <!-- Galeri 3 -->
+                <div class="group relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-sm">
+                    <img src="https://placehold.co/600x450/334155/FDE68A?text=Set+Kursi+Futura+VIP+Rajabasa" 
+                         alt="Penataan Kursi Futura dan Meja Prasmanan di Rajabasa" 
+                         onerror="this.src='https://placehold.co/600x450/1E293B/FFFFFF?text=Kursi+Futura+VIP'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex flex-col justify-end p-4">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Penataan Tamu</span>
+                        <p class="text-sm font-bold text-white">250 Kursi Futura + Blower — Rajabasa</p>
+                    </div>
+                </div>
+
+                <!-- Galeri 4 -->
+                <div class="group relative rounded-2xl overflow-hidden bg-navy-900 aspect-[4/3] shadow-sm">
+                    <img src="https://placehold.co/600x450/0F172A/38BDF8?text=Tenda+Bazar+UMKM+Enggal" 
+                         alt="Tenda Sarnafil Bazar di Enggal Bandar Lampung" 
+                         onerror="this.src='https://placehold.co/600x450/1E293B/FFFFFF?text=Tenda+Sarnafil+Bazar'"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-900/90 via-navy-900/20 to-transparent flex flex-col justify-end p-4">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Event & Bazar</span>
+                        <p class="text-sm font-bold text-white">20 Unit Tenda Sarnafil — Lapangan Enggal</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bagian 3 Testimoni Pelanggan Lokal -->
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold tracking-wider uppercase text-amber-600">Kata Pelanggan Kami</span>
+                <h3 class="font-display font-bold text-2xl text-navy-900 mt-1">
+                    Dipercaya Keluarga & Instansi di Lampung
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimoni 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed mb-5">
+                        "Alhamdulillah acara pernikahan adik saya di daerah Kedaton berjalan lancar. Tenda dekorasinya bersih banget, kain plafonnya wangi dan rapi, pemasangannya juga sudah beres dari H-2 sore."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold flex items-center justify-center text-sm">
+                            RH
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-navy-900">Ibu Rahmawati</p>
+                            <p class="text-xs text-slate-500">Pelanggan Resepsi — Kedaton, Bandar Lampung</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimoni 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed mb-5">
+                        "Sewa tenda roder dan 200 kursi futura untuk acara gathering kantor di Sukarame. Tim Surya Kedaton sangat komunikatif, survei lokasi cepat, dan konstruksi tendanya kokoh meski sempat hujan angin."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-amber-500 text-navy-900 font-bold flex items-center justify-center text-sm">
+                            AP
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-navy-900">Bpk. Andi Pratama</p>
+                            <p class="text-xs text-slate-500">Panitia Event Kantor — Sukarame, Bandar Lampung</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimoni 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed mb-5">
+                        "Harga sangat bersahabat dan transparan. Kami ambil paket syukuran rumah di Kemiling, semua lengkap mulai dari tenda, meja prasmanan, sampai kipas blower yang bikin tamu adem."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 rounded-full bg-navy-900 text-amber-400 font-bold flex items-center justify-center text-sm">
+                            DS
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-navy-900">Dian Safitri</p>
+                            <p class="text-xs text-slate-500">Acara Aqiqah — Kemiling, Bandar Lampung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. FOOTER LENGKAP ==================== -->
+    <footer class="bg-navy-900 text-slate-300 pt-16 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Kolom 1: Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center text-navy-900">
+                            <i class="fa-solid fa-tent text-xl"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-lg text-white block leading-none">
+                                Surya Kedaton
+                            </span>
+                            <span class="text-[11px] font-semibold tracking-widest uppercase text-amber-400">
+                                Tenda & Event Equipment
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Partner penyewaan tenda pesta, tenda roder VIP, kursi, panggung, dan tata suara terpercaya di Kota Bandar Lampung sejak 2011.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="#" aria-label="Instagram Surya Kedaton Tenda" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-amber-500 hover:text-navy-900 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook Surya Kedaton Tenda" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-amber-500 hover:text-navy-900 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/6281272008899" target="_blank" aria-label="WhatsApp Surya Kedaton Tenda" class="w-9 h-9 rounded-lg bg-white/5 hover:bg-emerald-600 hover:text-white flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom 2: Area Layanan -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Area Layanan Utama</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Kedaton, Rajabasa & Labuhan Ratu</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Way Halim, Sukarame & Tanjung Senang</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Tanjung Karang Pusat, Timur & Barat</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Kemiling, Langkapura & Teluk Betung</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400 text-xs"></i> Natar (Lampung Selatan) & Gedong Tataan</li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Jam Operasional -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Jam Operasional</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex justify-between">
+                            <span>Senin - Sabtu:</span>
+                            <span class="text-white font-medium">08.00 - 17.00 WIB</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Minggu / Hari Libur:</span>
+                            <span class="text-white font-medium">09.00 - 15.00 WIB</span>
+                        </li>
+                        <li class="pt-2 text-xs text-amber-400 flex items-start gap-2">
+                            <i class="fa-solid fa-truck-fast mt-0.5"></i>
+                            <span>Tim pemasangan & bongkar beroperasi 24 jam sesuai jadwal acara klien.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 4: Kontak & Alamat Gudang -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Kontak & Gudang</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                            <span>Jl. Teuku Umar No. 48, Kel. Surabaya, Kec. Kedaton, Kota Bandar Lampung, Lampung 35141</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-base"></i>
+                            <a href="https://wa.me/6281272008899" target="_blank" class="hover:text-white transition-colors">
+                                0812-7200-8899 (Admin Pemesanan)
+                            </a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-amber-400"></i>
+                            <span>halo@suryakedatontenda.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Surya Kedaton Tenda Bandar Lampung. Seluruh hak cipta dilindungi.</p>
+                <p>Dibuat untuk kemudahan perencanaan acara Anda di Bumi Ruwa Jurai.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT INTERAKTIF ==================== -->
+    <script>
+        // Data Katalog Produk Surya Kedaton Tenda
+        const catalogItems = [
+            {
+                id: 'tenda-plafon',
+                category: 'dekorasi',
+                categoryLabel: 'Tenda Dekorasi',
+                name: 'Tenda Plafon Standar',
+                specs: 'Rangka besi galvanis kokoh, plafon kain putih bersih, tinggi tiang 3.5m.',
+                price: 25000,
+                unit: 'm²',
+                icon: 'fa-tent',
+                actionType: 'tent',
+                tentValue: 'plafon'
+            },
+            {
+                id: 'tenda-dekorasi',
+                category: 'dekorasi',
+                categoryLabel: 'Tenda Dekorasi',
+                name: 'Tenda Dekorasi Serut / Balon',
+                specs: 'Kombinasi kain serut dua warna (emas/putih/maroon), rumbai elegan & lampu.',
+                price: 40000,
+                unit: 'm²',
+                icon: 'fa-wand-magic-sparkles',
+                actionType: 'tent',
+                tentValue: 'dekorasi'
+            },
+            {
+                id: 'tenda-roder',
+                category: 'roder',
+                categoryLabel: 'Tenda Roder/VIP',
+                name: 'Tenda Roder Bentang Lebar VIP',
+                specs: 'Struktur aluminium profil berat tanpa tiang tengah, lebar bentang 10m - 20m.',
+                price: 75000,
+                unit: 'm²',
+                icon: 'fa-building-columns',
+                actionType: 'tent',
+                tentValue: 'roder'
+            },
+            {
+                id: 'tenda-vip-kristal',
+                category: 'roder',
+                categoryLabel: 'Tenda Roder/VIP',
+                name: 'Tenda Dekorasi VIP + Chandelier',
+                specs: 'Full dekorasi plafon tertutup rapat dengan lampu gantung kristal mewah.',
+                price: 55000,
+                unit: 'm²',
+                icon: 'fa-gem',
+                actionType: 'tent',
+                tentValue: 'vip_dekor'
+            },
+            {
+                id: 'kursi-futura',
+                category: 'kursi',
+                categoryLabel: 'Kursi & Meja',
+                name: 'Kursi Futura + Cover & Pita',
+                specs: 'Kursi susun rangka stainless empuk, lengkap sarung ketat bersih & pita warna.',
+                price: 12000,
+                unit: 'unit',
+                icon: 'fa-chair',
+                actionType: 'addon_chair'
+            },
+            {
+                id: 'karpet-dasar',
+                category: 'kursi',
+                categoryLabel: 'Kursi & Meja',
+                name: 'Karpet Dasar Merah / Abu-Abu',
+                specs: 'Karpet buana tebal dan bersih untuk melapisi lantai/aspal di bawah tenda.',
+                price: 10000,
+                unit: 'm²',
+                icon: 'fa-rug',
+                actionType: 'addon_carpet'
+            },
+            {
+                id: 'kipas-blower',
+                category: 'kursi',
+                categoryLabel: 'Kursi & Meja',
+                name: 'Kipas Angin Blower / Misty Fan',
+                specs: 'Kipas kabut air berkapasitas tangki besar untuk menyejukkan area tamu.',
+                price: 350000,
+                unit: 'unit',
+                icon: 'fa-fan',
+                actionType: 'addon_blower'
+            },
+            {
+                id: 'panggung-pelaminan',
+                category: 'panggung',
+                categoryLabel: 'Panggung & Sound',
+                name: 'Set Panggung Pelaminan (4m x 3m)',
+                specs: 'Rangka besi kokoh dengan papan multiplek tebal, dilapisi karpet & tangga.',
+                price: 750000,
+                unit: 'set',
+                icon: 'fa-layer-group',
+                actionType: 'addon_stage'
+            },
+            {
+                id: 'sound-system',
+                category: 'panggung',
+                categoryLabel: 'Panggung & Sound',
+                name: 'Paket Sound System Acara (2000W)',
+                specs: '2 Speaker aktif, mixer audio, 2 mic wireless, & operator standby selama acara.',
+                price: 1200000,
+                unit: 'paket',
+                icon: 'fa-volume-high',
+                actionType: 'addon_sound'
+            }
+        ];
+
+        // Nomor WhatsApp Admin Surya Kedaton Tenda
+        const ADMIN_WA_NUMBER = '6281272008899';
+
+        // Format angka ke Rupiah Indonesia
+        function formatRupiah(angka) {
+            return new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0
+            }).format(angka);
+        }
+
+        // Render Kartu Katalog berdasarkan Filter Kategori
+        function renderCatalog(filterCategory = 'semua') {
+            const grid = document.getElementById('catalog-grid');
+            const filteredItems = filterCategory === 'semua' 
+                ? catalogItems 
+                : catalogItems.filter(item => item.category === filterCategory);
+
+            grid.innerHTML = filteredItems.map(item => `
+                <div class="bg-slate-50 rounded-2xl border border-slate-200/90 p-6 flex flex-col justify-between hover:border-amber-400 hover:shadow-md transition-all group">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold px-3 py-1 rounded-full bg-white border border-slate-200 text-navy-900">
+                                ${item.categoryLabel}
+                            </span>
+                            <div class="w-10 h-10 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+                                <i class="fa-solid ${item.icon}"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-display font-bold text-lg text-navy-900 mb-2">${item.name}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.specs}</p>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-[11px] text-slate-500 block">Estimasi Sewa</span>
+                            <span class="font-display font-extrabold text-base text-navy-900">${formatRupiah(item.price)}</span>
+                            <span class="text-xs text-slate-500">/ ${item.unit}</span>
+                        </div>
+                        <button onclick="selectItemToCalculator('${item.id}')" 
+                                class="px-3.5 py-2.5 rounded-xl bg-navy-900 hover:bg-amber-500 text-white hover:text-navy-900 text-xs font-bold transition-colors flex items-center gap-1.5 shrink-0">
+                            <i class="fa-solid fa-plus"></i>
+                            <span>Pilih di Kalkulator</span>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Fungsi saat tombol "Pilih di Kalkulator" pada katalog diklik
+        function selectItemToCalculator(itemId) {
+            const item = catalogItems.find(i => i.id === itemId);
+            if (!item) return;
+
+            if (item.actionType === 'tent') {
+                document.getElementById('calc-tent-type').value = item.tentValue;
+            } else if (item.actionType === 'addon_chair') {
+                document.getElementById('addon-chair-check').checked = true;
+            } else if (item.actionType === 'addon_carpet') {
+                document.getElementById('addon-carpet-check').checked = true;
+            } else if (item.actionType === 'addon_blower') {
+                document.getElementById('addon-blower-check').checked = true;
+            } else if (item.actionType === 'addon_stage') {
+                document.getElementById('addon-stage-check').checked = true;
+            } else if (item.actionType === 'addon_sound') {
+                document.getElementById('addon-sound-check').checked = true;
+            }
+
+            updateCalculator();
+            showCalcNotification(`"${item.name}" telah dipilih di kalkulator estimasi.`);
+            document.getElementById('kalkulator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Fungsi saat tombol "Simulasikan Paket Ini" diklik
+        function applyPackageToCalculator(tentType, length, width, chairQty, blowerQty, hasCarpet, hasStage, packageName) {
+            document.getElementById('calc-tent-type').value = tentType;
+            document.getElementById('calc-length').value = length;
+            document.getElementById('calc-width').value = width;
+            
+            document.getElementById('addon-chair-check').checked = chairQty > 0;
+            document.getElementById('addon-chair-qty').value = chairQty;
+
+            document.getElementById('addon-blower-check').checked = blowerQty > 0;
+            document.getElementById('addon-blower-qty').value = blowerQty;
+
+            document.getElementById('addon-carpet-check').checked = hasCarpet;
+            document.getElementById('addon-stage-check').checked = hasStage;
+
+            updateCalculator();
+            showCalcNotification(`Konfigurasi "${packageName}" telah dimuat. Anda masih bisa menyesuaikan ukurannya.`);
+            document.getElementById('kalkulator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Tampilkan pesan notifikasi di atas kalkulator
+        function showCalcNotification(message) {
+            const box = document.getElementById('calc-notification');
+            const text = document.getElementById('calc-notification-text');
+            text.textContent = message;
+            box.classList.remove('hidden');
+        }
+
+        // Perhitungan Utama Kalkulator Estimasi
+        function updateCalculator() {
+            const tentSelect = document.getElementById('calc-tent-type');
+            const selectedOption = tentSelect.options[tentSelect.selectedIndex];
+            const tentName = selectedOption.text.split('—')[0].trim();
+            const tentPricePerSqm = parseInt(selectedOption.getAttribute('data-price'), 10);
+
+            const length = Math.max(1, parseFloat(document.getElementById('calc-length').value) || 0);
+            const width = Math.max(1, parseFloat(document.getElementById('calc-width').value) || 0);
+            const area = Math.round(length * width);
+
+            // Update badge luas area
+            document.getElementById('calc-area-badge').textContent = `Luas: ${area} m²`;
+            document.getElementById('addon-carpet-preview').textContent = `${area} m²`;
+
+            const tentSubtotal = area * tentPricePerSqm;
+            let total = tentSubtotal;
+
+            const breakdownItems = [
+                {
+                    label: `${tentName} (${length}m x ${width}m = ${area} m²)`,
+                    amount: tentSubtotal
+                }
+            ];
+
+            // Cek Kursi Futura
+            const chairChecked = document.getElementById('addon-chair-check').checked;
+            const chairQty = Math.max(0, parseInt(document.getElementById('addon-chair-qty').value, 10) || 0);
+            if (chairChecked && chairQty > 0) {
+                const chairCost = chairQty * 12000;
+                total += chairCost;
+                breakdownItems.push({
+                    label: `Kursi Futura + Cover (${chairQty} unit)`,
+                    amount: chairCost
+                });
+            }
+
+            // Cek Kipas Blower
+            const blowerChecked = document.getElementById('addon-blower-check').checked;
+            const blowerQty = Math.max(0, parseInt(document.getElementById('addon-blower-qty').value, 10) || 0);
+            if (blowerChecked && blowerQty > 0) {
+                const blowerCost = blowerQty * 350000;
+                total += blowerCost;
+                breakdownItems.push({
+                    label: `Kipas Angin Blower (${blowerQty} unit)`,
+                    amount: blowerCost
+                });
+            }
+
+            // Cek Karpet Dasar
+            const carpetChecked = document.getElementById('addon-carpet-check').checked;
+            if (carpetChecked) {
+                const carpetCost = area * 10000;
+                total += carpetCost;
+                breakdownItems.push({
+                    label: `Karpet Dasar Full Area (${area} m²)`,
+                    amount: carpetCost
+                });
+            }
+
+            // Cek Panggung
+            const stageChecked = document.getElementById('addon-stage-check').checked;
+            if (stageChecked) {
+                const stageCost = 750000;
+                total += stageCost;
+                breakdownItems.push({
+                    label: `Set Panggung Pelaminan (4m x 3m)`,
+                    amount: stageCost
+                });
+            }
+
+            // Cek Sound System
+            const soundChecked = document.getElementById('addon-sound-check').checked;
+            if (soundChecked) {
+                const soundCost = 1200000;
+                total += soundCost;
+                breakdownItems.push({
+                    label: `Paket Sound System Acara (2000W)`,
+                    amount: soundCost
+                });
+            }
+
+            // Render Rincian di Panel Kanan
+            const breakdownContainer = document.getElementById('summary-breakdown');
+            breakdownContainer.innerHTML = breakdownItems.map(item => `
+                <div class="flex items-start justify-between gap-4">
+                    <span class="text-slate-300 leading-snug">${item.label}</span>
+                    <span class="font-semibold text-white shrink-0">${formatRupiah(item.amount)}</span>
+                </div>
+            `).join('');
+
+            // Update Tanggal & Kecamatan
+            const dateVal = document.getElementById('calc-date').value;
+            const districtVal = document.getElementById('calc-district').value;
+            
+            document.getElementById('summary-date-display').textContent = dateVal 
+                ? new Date(dateVal).toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+                : 'Belum ditentukan';
+            document.getElementById('summary-district-display').textContent = districtVal;
+
+            // Update Total Harga
+            document.getElementById('summary-total').textContent = formatRupiah(total);
+
+            return {
+                breakdownItems,
+                dateText: document.getElementById('summary-date-display').textContent,
+                districtVal,
+                totalText: formatRupiah(total)
+            };
+        }
+
+        // Susun Pesan Terformat untuk WhatsApp
+        function generateWhatsAppMessage() {
+            const data = updateCalculator();
+            const rincianText = data.breakdownItems
+                .map((item, idx) => `${idx + 1}. ${item.label} : ${formatRupiah(item.amount)}`)
+                .join('\n');
+
+            return `Halo Admin *Surya Kedaton Tenda* Bandar Lampung,\nSaya ingin menanyakan ketersediaan jadwal & memesan perlengkapan acara dengan rincian estimasi berikut:\n\n` +
+                   `*Jadwal & Lokasi:*\n` +
+                   `• Tanggal Acara: ${data.dateText}\n` +
+                   `• Kecamatan: ${data.districtVal}\n\n` +
+                   `*Rincian Kebutuhan:*\n${rincianText}\n\n` +
+                   `*Total Estimasi Awal: ${data.totalText}*\n\n` +
+                   `Mohon info ketersediaan dan jadwal survei lokasinya. Terima kasih.`;
+        }
+
+        // Inisialisasi Event Listeners saat DOM siap
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set default tanggal acara 14 hari dari hari ini
+            const defaultDate = new Date();
+            defaultDate.setDate(defaultDate.getDate() + 14);
+            document.getElementById('calc-date').valueAsDate = defaultDate;
+
+            // Render Katalog Awal
+            renderCatalog('semua');
+            updateCalculator();
+
+            // Event Listener Filter Katalog
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-navy-900', 'text-white');
+                        b.classList.add('bg-slate-100', 'text-slate-700');
+                    });
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                    btn.classList.add('bg-navy-900', 'text-white');
+
+                    renderCatalog(btn.getAttribute('data-filter'));
+                });
+            });
+
+            // Event Listener Input Kalkulator
+            const calcInputs = [
+                'calc-tent-type', 'calc-length', 'calc-width',
+                'addon-chair-check', 'addon-chair-qty',
+                'addon-blower-check', 'addon-blower-qty',
+                'addon-carpet-check', 'addon-stage-check', 'addon-sound-check',
+                'calc-date', 'calc-district'
+            ];
+            calcInputs.forEach(id => {
+                const el = document.getElementById(id);
+                el.addEventListener('input', updateCalculator);
+                el.addEventListener('change', updateCalculator);
+            });
+
+            // Tombol Reset Kalkulator
+            document.getElementById('btn-reset-calc').addEventListener('click', () => {
+                document.getElementById('calc-tent-type').value = 'dekorasi';
+                document.getElementById('calc-length').value = 8;
+                document.getElementById('calc-width').value = 6;
+                document.getElementById('addon-chair-check').checked = true;
+                document.getElementById('addon-chair-qty').value = 60;
+                document.getElementById('addon-blower-check').checked = true;
+                document.getElementById('addon-blower-qty').value = 2;
+                document.getElementById('addon-carpet-check').checked = false;
+                document.getElementById('addon-stage-check').checked = false;
+                document.getElementById('addon-sound-check').checked = false;
+                document.getElementById('calc-district').value = 'Kedaton';
+                updateCalculator();
+                showCalcNotification('Kalkulator telah dikembalikan ke pengaturan awal.');
+            });
+
+            // Modal Pratinjau WhatsApp
+            const waModal = document.getElementById('wa-modal');
+            const waPreviewTextarea = document.getElementById('wa-message-preview');
+            const waDirectLink = document.getElementById('btn-direct-wa');
+
+            document.getElementById('btn-preview-wa').addEventListener('click', () => {
+                const message = generateWhatsAppMessage();
+                waPreviewTextarea.value = message;
+                waDirectLink.href = `https://wa.me/${ADMIN_WA_NUMBER}?text=${encodeURIComponent(message)}`;
+                waModal.classList.remove('hidden');
+            });
+
+            document.getElementById('close-wa-modal').addEventListener('click', () => {
+                waModal.classList.add('hidden');
+            });
+
+            waModal.addEventListener('click', (e) => {
+                if (e.target === waModal) waModal.classList.add('hidden');
+            });
+
+            // Tombol Salin Teks (menggunakan document.execCommand('copy'))
+            document.getElementById('btn-copy-wa').addEventListener('click', () => {
+                waPreviewTextarea.select();
+                waPreviewTextarea.setSelectionRange(0, 99999);
+                try {
+                    document.execCommand('copy');
+                    const label = document.getElementById('copy-btn-label');
+                    label.textContent = 'Tersalin!';
+                    setTimeout(() => { label.textContent = 'Salin Teks'; }, 2000);
+                } catch (err) {
+                    console.error('Gagal menyalin teks:', err);
+                }
+            });
+
+            // Toggle Menu Mobile
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
